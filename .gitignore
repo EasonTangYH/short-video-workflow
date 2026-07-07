@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# 隐私 / 敏感数据 —— 绝不上传
+.env
+*.env
+**/browser_cookies/
+ref/                 # 语音克隆的参考音频
+*.wav                # 配音音频
+素材库.json           # 私有素材元数据
+素材库.md
+复盘数据.json          # 私有运营数据
+.backups/            # 项目卡写回备份
+
+# 大体积渲染产物（本地保留即可）
+*.mov
+renders/
+
+# 依赖
+node_modules/
+.venv/
