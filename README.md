@@ -4,7 +4,7 @@
 >
 > A short-video creator's end-to-end production workflow: **topic research → script & storyboard → data-motion HTML → AI voiceover → editing → publishing**, plus an offline **video-project dashboard** tool.
 
-🔗 **在线工具 / Live tool**：<!-- PAGES_URL -->（部署后回填 / filled in after deploy）
+🔗 **在线工具 / Live tool**：https://easontangyh.github.io/short-video-workflow/
 
 ---
 
